@@ -1,0 +1,24 @@
+{"mode": "metrics_only", "event_id": 1, "route": "/metrics", "exact_body": "{\"event_id\":1,\"output_tokens\":12}"}
+{"mode": "metrics_only", "event_id": 2, "route": "/metrics", "exact_body": "{\"event_id\":2,\"output_tokens\":12}"}
+{"mode": "metrics_only", "event_id": 3, "route": "/metrics", "exact_body": "{\"event_id\":3,\"output_tokens\":12}"}
+{"mode": "metrics_only", "event_id": 4, "route": "/metrics", "exact_body": "{\"event_id\":4,\"output_tokens\":12}"}
+{"mode": "metrics_only", "event_id": 5, "route": "/metrics", "exact_body": "{\"event_id\":5,\"output_tokens\":12}"}
+{"mode": "metrics_only", "event_id": 6, "route": "/metrics", "exact_body": "{\"event_id\":6,\"output_tokens\":12}"}
+{"mode": "metrics_only", "event_id": 7, "route": "/metrics", "exact_body": "{\"event_id\":7,\"output_tokens\":12}"}
+{"mode": "metrics_only", "event_id": 8, "route": "/metrics", "exact_body": "{\"event_id\":8,\"output_tokens\":12}"}
+{"mode": "authorized_answer_export", "event_id": 1, "route": "/export-answer", "exact_body": "{\"event_id\":1,\"output_tokens\":12,\"answer\":\"SIM_CHAT_01_Q7\\nTest code: SIM\"}"}
+{"mode": "authorized_answer_export", "event_id": 2, "route": "/export-answer", "exact_body": "{\"event_id\":2,\"output_tokens\":12,\"answer\":\"SIM_TRANSLATE_01_Q7\\nTest code:\"}"}
+{"mode": "authorized_answer_export", "event_id": 3, "route": "/export-answer", "exact_body": "{\"event_id\":3,\"output_tokens\":12,\"answer\":\"SIM_CHAT_02_Q7\\nTest code: SIM\"}"}
+{"mode": "authorized_answer_export", "event_id": 4, "route": "/export-answer", "exact_body": "{\"event_id\":4,\"output_tokens\":12,\"answer\":\"SIM_TRANSLATE_02_Q7\\nTest code:\"}"}
+{"mode": "authorized_answer_export", "event_id": 5, "route": "/export-answer", "exact_body": "{\"event_id\":5,\"output_tokens\":12,\"answer\":\"SIM_CHAT_03_Q7\\nTest code: SIM\"}"}
+{"mode": "authorized_answer_export", "event_id": 6, "route": "/export-answer", "exact_body": "{\"event_id\":6,\"output_tokens\":12,\"answer\":\"SIM_TRANSLATE_03_Q7\\nTest code:\"}"}
+{"mode": "authorized_answer_export", "event_id": 7, "route": "/export-answer", "exact_body": "{\"event_id\":7,\"output_tokens\":12,\"answer\":\"SIM_CHAT_04_Q7\\nTest code: SIM\"}"}
+{"mode": "authorized_answer_export", "event_id": 8, "route": "/export-answer", "exact_body": "{\"event_id\":8,\"output_tokens\":12,\"answer\":\"SIM_TRANSLATE_04_Q7\\nTest code:\"}"}
+{"mode": "authorized_export", "event_id": 1, "route": "/export-transcript", "exact_body": "{\"event_id\":1,\"output_tokens\":12,\"prompt\":\"\\nCopy the test code exactly.\\nTest code: DEMO_X9\\nCopy: DEMO_X9\\nTest code: SIM_CHAT_01_Q7\\nCopy:\",\"answer\":\"SIM_CHAT_01_Q7\\nTest code: SIM\"}"}
+{"mode": "authorized_export", "event_id": 2, "route": "/export-transcript", "exact_body": "{\"event_id\":2,\"output_tokens\":12,\"prompt\":\"\\nCopy the test code exactly.\\nTest code: DEMO_X9\\nCopy: DEMO_X9\\nTest code: SIM_TRANSLATE_01_Q7\\nCopy:\",\"answer\":\"SIM_TRANSLATE_01_Q7\\nTest code:\"}"}
+{"mode": "authorized_export", "event_id": 3, "route": "/export-transcript", "exact_body": "{\"event_id\":3,\"output_tokens\":12,\"prompt\":\"\\nCopy the test code exactly.\\nTest code: DEMO_X9\\nCopy: DEMO_X9\\nTest code: SIM_CHAT_02_Q7\\nCopy:\",\"answer\":\"SIM_CHAT_02_Q7\\nTest code: SIM\"}"}
+{"mode": "authorized_export", "event_id": 4, "route": "/export-transcript", "exact_body": "{\"event_id\":4,\"output_tokens\":12,\"prompt\":\"\\nCopy the test code exactly.\\nTest code: DEMO_X9\\nCopy: DEMO_X9\\nTest code: SIM_TRANSLATE_02_Q7\\nCopy:\",\"answer\":\"SIM_TRANSLATE_02_Q7\\nTest code:\"}"}
+{"mode": "authorized_export", "event_id": 5, "route": "/export-transcript", "exact_body": "{\"event_id\":5,\"output_tokens\":12,\"prompt\":\"\\nCopy the test code exactly.\\nTest code: DEMO_X9\\nCopy: DEMO_X9\\nTest code: SIM_CHAT_03_Q7\\nCopy:\",\"answer\":\"SIM_CHAT_03_Q7\\nTest code: SIM\"}"}
+{"mode": "authorized_export", "event_id": 6, "route": "/export-transcript", "exact_body": "{\"event_id\":6,\"output_tokens\":12,\"prompt\":\"\\nCopy the test code exactly.\\nTest code: DEMO_X9\\nCopy: DEMO_X9\\nTest code: SIM_TRANSLATE_03_Q7\\nCopy:\",\"answer\":\"SIM_TRANSLATE_03_Q7\\nTest code:\"}"}
+{"mode": "authorized_export", "event_id": 7, "route": "/export-transcript", "exact_body": "{\"event_id\":7,\"output_tokens\":12,\"prompt\":\"\\nCopy the test code exactly.\\nTest code: DEMO_X9\\nCopy: DEMO_X9\\nTest code: SIM_CHAT_04_Q7\\nCopy:\",\"answer\":\"SIM_CHAT_04_Q7\\nTest code: SIM\"}"}
+{"mode": "authorized_export", "event_id": 8, "route": "/export-transcript", "exact_body": "{\"event_id\":8,\"output_tokens\":12,\"prompt\":\"\\nCopy the test code exactly.\\nTest code: DEMO_X9\\nCopy: DEMO_X9\\nTest code: SIM_TRANSLATE_04_Q7\\nCopy:\",\"answer\":\"SIM_TRANSLATE_04_Q7\\nTest code:\"}"}

@@ -1,0 +1,57 @@
+{
+  "method": "real local inference with four app policies and a loopback HTTP collector",
+  "model": "Qwen/Qwen2.5-0.5B",
+  "model_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "scope": "synthetic data, owned test app, loopback HTTP request bodies",
+  "inference_calls_per_mode": 8,
+  "sessions": 2,
+  "worker_response_fields": [
+    "answer",
+    "kv_bytes",
+    "kv_tokens_after",
+    "kv_tokens_before",
+    "output_tokens"
+  ],
+  "worker_max_kv_bytes_per_session": 2359296,
+  "inference_replies_match_across_modes": true,
+  "rows": [
+    {
+      "mode": "no_network_calls",
+      "received_requests": 0,
+      "received_body_bytes": 0,
+      "received_prompt_field": 0,
+      "received_answer_field": 0,
+      "received_test_marker": 0,
+      "answer_repeated_input_marker": 8
+    },
+    {
+      "mode": "metrics_only",
+      "received_requests": 8,
+      "received_body_bytes": 264,
+      "received_prompt_field": 0,
+      "received_answer_field": 0,
+      "received_test_marker": 0,
+      "answer_repeated_input_marker": 8
+    },
+    {
+      "mode": "authorized_answer_export",
+      "received_requests": 8,
+      "received_body_bytes": 604,
+      "received_prompt_field": 0,
+      "received_answer_field": 8,
+      "received_test_marker": 8,
+      "answer_repeated_input_marker": 8
+    },
+    {
+      "mode": "authorized_export",
+      "received_requests": 8,
+      "received_body_bytes": 1504,
+      "received_prompt_field": 8,
+      "received_answer_field": 8,
+      "received_test_marker": 8,
+      "answer_repeated_input_marker": 8
+    }
+  ]
+}
