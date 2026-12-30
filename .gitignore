@@ -3,3 +3,6 @@
 /*.pdb
 /*.ilk
 /llms_cache_switch
+/artifacts/
+/vendor/
+__pycache__/

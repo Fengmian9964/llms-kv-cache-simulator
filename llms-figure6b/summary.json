@@ -1,0 +1,65 @@
+{
+  "model_name": "Qwen/Qwen2.5-0.5B",
+  "dataset_name": "Salesforce/wikitext, wikitext-2-raw-v1 test",
+  "model_weights_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+  "model_config_sha256": "479dcf0c5286339e41ad3992cd08ae88a467c4187587936248e2b7c96283484b",
+  "dataset_sha256": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+  "python": "3.14.4",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.57.3",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "chunk_tokens": 16,
+  "prefix_tokens": 384,
+  "suffix_tokens": 128,
+  "raw_tokens": 298939,
+  "selected_windows": 583,
+  "available_windows": 583,
+  "random_control_seed_base": 20261230,
+  "results": [
+    {
+      "strategy": "fp16",
+      "scored_tokens": 74041,
+      "mean_nll": 2.6012854483179084,
+      "ppl": 13.481056102767417,
+      "kv_payload_bytes": 4718592,
+      "kv_metadata_bytes": 0,
+      "kv_total_bytes": 4718592
+    },
+    {
+      "strategy": "uniform8",
+      "scored_tokens": 74041,
+      "mean_nll": 2.6013700912058675,
+      "ppl": 13.48219722658202,
+      "kv_payload_bytes": 2359296,
+      "kv_metadata_bytes": 589848,
+      "kv_total_bytes": 2949144
+    },
+    {
+      "strategy": "uniform4",
+      "scored_tokens": 74041,
+      "mean_nll": 2.607086392363222,
+      "ppl": 13.559486219312864,
+      "kv_payload_bytes": 1179648,
+      "kv_metadata_bytes": 589848,
+      "kv_total_bytes": 1769496
+    },
+    {
+      "strategy": "attention8_4_2",
+      "scored_tokens": 74041,
+      "mean_nll": 2.6153467704146554,
+      "ppl": 13.6719565860188,
+      "kv_payload_bytes": 1179648,
+      "kv_metadata_bytes": 589848,
+      "kv_total_bytes": 1769496
+    },
+    {
+      "strategy": "random8_4_2",
+      "scored_tokens": 74041,
+      "mean_nll": 2.6929605664617116,
+      "ppl": 14.775354651086454,
+      "kv_payload_bytes": 1179648,
+      "kv_metadata_bytes": 589848,
+      "kv_total_bytes": 1769496
+    }
+  ]
+}

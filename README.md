@@ -2,6 +2,11 @@
 
 基于 [LLM as a System Service on Mobile Devices](https://arxiv.org/abs/2403.11805) §3.1–3.4 的 C++17 学习实验。两个 App 共用一个模型，模拟从聊天切到翻译，再切回聊天时的 KV 分块、内存回收与恢复规划。
 
+## 后续实验
+
+- [LLMS 图 6(b) 本机对照](llms-figure6b/) 用 Qwen2.5-0.5B 的真实 KV 缓存评估压缩。相同存储预算下，按注意力混合位宽的困惑度低于随机混合，统一 4 位在本次实验中最低。附 583 个测试窗口的结果和复跑脚本。
+- [双会话 KV 缓存隔离](kv-cache-isolation/) 用 C++ 验证合法恢复、跨租户请求在文件 I/O 前被拒绝和槽位复用后旧句柄失效。附三轮原始计时。
+
 ## 怎么运行
 
 在 Windows 的 **Visual Studio Developer PowerShell** 中进入仓库目录：
